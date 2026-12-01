@@ -6,6 +6,10 @@ Copyright 2011 ~ 2026 - Arith Hsu, Atlas Team
 
 ## Change Log
 
+## v1.55.00 (Dec. 01, 2026)
+
+- TOC update to support WoW 12.1.7
+
 ### v1.54.01 (Oct. 20, 2026)
 
 - Forever updates:
